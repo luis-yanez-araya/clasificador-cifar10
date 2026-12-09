@@ -1,0 +1,39 @@
+name: CI - Pruebas del Modelo Deep Learning
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verificar archivos de modelos
+        run: |
+          ls -lh
+          test -f modelo_inicial.keras || test -f modelos/modelo_inicial.keras
+          test -f modelo_mejorado.keras || test -f modelos/modelo_mejorado.keras
+          test -f modelo_optimizado.tflite || test -f modelos/modelo_optimizado.tflite
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install tensorflow numpy pytest
+          fi
+
+      - name: Ejecutar pruebas con pytest
+        run: pytest -v
