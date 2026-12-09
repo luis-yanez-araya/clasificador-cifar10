@@ -1,0 +1,4 @@
+﻿Modelo,Tamaño (MiB),Latencia promedio (ms),Latencia mediana (ms),Latencia P95 (ms),Predicciones por segundo
+Inicial,0.1366,11.0665,10.4697,15.6649,90.3626
+Mejorado,4.1627,48.8456,46.5563,80.7063,20.4727
+Optimizado,0.3545,0.3958,0.3877,0.435,2526.2494

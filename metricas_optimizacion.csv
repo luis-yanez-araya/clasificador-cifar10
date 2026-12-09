@@ -1,0 +1,9 @@
+﻿Indicador,Resultado
+Técnica aplicada,Cuantización de rango dinámico
+Formato original,.keras
+Formato optimizado,.tflite
+Tamaño mejorado (MiB),4.1627
+Tamaño optimizado (MiB),0.3545
+Reducción del tamaño (%),91.48
+Tiempo de conversión (s),2.4776
+Archivo generado,modelo_optimizado.tflite

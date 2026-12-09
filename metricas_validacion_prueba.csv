@@ -1,0 +1,6 @@
+﻿Indicador,Validación,Prueba,Diferencia
+Accuracy,0.71,0.7134,0.0034
+Loss,0.8388,0.843,0.0042
+Precision macro,0.7087,0.7146,0.0059
+Recall macro,0.71,0.7134,0.0034
+F1-score macro,0.7061,0.7098,0.0037

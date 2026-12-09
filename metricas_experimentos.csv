@@ -1,0 +1,11 @@
+﻿Indicador,Modelo inicial,Experimento 1,Experimento 2,Experimento 3
+Accuracy validación (%),28.35,57.55,71.0,70.69
+Loss validación,1.9744,1.2325,0.8388,0.8459
+Precision macro,0.2913,0.5784,0.7087,0.7131
+Recall macro,0.2835,0.5755,0.71,0.7069
+F1-score macro,0.2543,0.5751,0.7061,0.6981
+Cantidad de parámetros,29210.0,29210.0,357706.0,357706.0
+Tamaño (MiB),0.1366,0.3629,4.1633,4.1729
+Latencia promedio (ms),6.7846,14.0194,20.7336,23.125
+Latencia mediana (ms),6.4245,10.8577,20.1113,21.8228
+Latencia P95 (ms),9.7072,27.9257,24.4447,34.5281

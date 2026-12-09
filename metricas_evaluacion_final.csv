@@ -1,0 +1,7 @@
+﻿Indicador,Modelo inicial,Modelo mejorado,Modelo optimizado
+Accuracy (%),28.93,71.34,71.4
+Precision macro,0.2939,0.7146,0.715
+Recall macro,0.2893,0.7134,0.714
+F1-score macro,0.2604,0.7098,0.7103
+Clasificaciones correctas,2893.0,7134.0,7140.0
+Clasificaciones incorrectas,7107.0,2866.0,2860.0
