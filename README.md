@@ -27,3 +27,10 @@ Proyecto de Deep Learning: mejora y optimización de una red neuronal convolucio
 
 1. Abrir el notebook en Google Colab.
 2. Ejecutar todas las celdas en orden (*Entorno de ejecución → Ejecutar todas*).
+
+## 1. Instalación de dependencias
+
+1. Clona el repositorio y entra a la carpeta del proyecto:
+   ```bash
+   git clone [suspicious link removed]
+   cd clasificador-cifar10
